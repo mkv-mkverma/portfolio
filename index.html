@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manish Kumar Verma — Senior Software Engineer, Frontend Lead</title>
+  <meta name="description" content="Manish Kumar Verma — Senior Software Engineer with 10 years building scalable React &amp; Angular applications. Performance, accessibility, and CI/CD specialist based in Bengaluru.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="#top" class="logo" aria-label="Manish Kumar Verma, home">
+        <span class="logo-bracket">&lt;</span>MKV<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#impact">Impact</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="assets/Manish_Kumar_Verma_Resume.pdf" download>Résumé ↓</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow mono">Senior Software Engineer — Frontend Lead</p>
+        <h1 class="hero-name">Manish Kumar<br>Verma</h1>
+        <p class="hero-meta mono">10 YEARS &nbsp;·&nbsp; REACT &amp; ANGULAR &nbsp;·&nbsp; BENGALURU, INDIA</p>
+        <p class="hero-tagline">
+          I build frontend systems that scale — from AgriTech dashboards to AI products —
+          and make them faster, lighter, and more accessible along the way.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="assets/Manish_Kumar_Verma_Resume.pdf" download>Download résumé</a>
+          <a class="btn btn-ghost" href="mailto:manishverma.cse@gmail.com">Email me</a>
+        </div>
+      </div>
+      <a href="#impact" class="scroll-cue mono" aria-label="Scroll to impact section">scroll<span class="scroll-cue-line"></span></a>
+    </section>
+
+    <!-- ============ IMPACT / METRICS CONSOLE (signature element) ============ -->
+    <section class="impact" id="impact">
+      <div class="section-head">
+        <p class="eyebrow mono">// impact</p>
+        <h2>Measured, not just claimed</h2>
+        <p class="section-intro">Every line below is a real number from a real release.</p>
+      </div>
+
+      <div class="console reveal" data-reveal>
+        <div class="console-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+          <span class="console-title mono">impact.log</span>
+        </div>
+        <div class="console-body mono">
+          <p class="console-line console-prompt">$ git log --stat --author=manish --since="2015"</p>
+
+          <p class="console-line" data-stat data-value="80" data-suffix="%">
+            <span class="stat-num">0%</span>
+            <span class="stat-label">↓ deployment errors — Jenkins CI/CD shipped straight to AWS S3 / EC2</span>
+          </p>
+          <p class="console-line" data-stat data-value="90" data-suffix="%+">
+            <span class="stat-num">0%+</span>
+            <span class="stat-label">test coverage held across teams, enforced with Jest</span>
+          </p>
+          <p class="console-line" data-stat data-value="50" data-suffix="%">
+            <span class="stat-num">0%</span>
+            <span class="stat-label">↓ page load time — tuned with Chrome DevTools &amp; Lighthouse</span>
+          </p>
+          <p class="console-line" data-stat data-value="40" data-suffix="%">
+            <span class="stat-num">0%</span>
+            <span class="stat-label">↓ production bundle size via code-splitting &amp; lazy loading</span>
+          </p>
+          <p class="console-line" data-stat data-value="20" data-suffix="%">
+            <span class="stat-num">0%</span>
+            <span class="stat-label">↑ user engagement after a WCAG 2.1 accessibility pass</span>
+          </p>
+          <p class="console-line" data-stat data-value="4" data-suffix="+">
+            <span class="stat-num">0+</span>
+            <span class="stat-label">engineers mentored into senior-ready contributors</span>
+          </p>
+          <p class="console-line console-prompt">$ <span class="cursor" aria-hidden="true"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience" id="experience">
+      <div class="section-head">
+        <p class="eyebrow mono">// experience</p>
+        <h2>Where the work happened</h2>
+      </div>
+
+      <div class="timeline">
+
+        <article class="timeline-item reveal" data-reveal>
+          <div class="timeline-date mono">May 2022 — Present</div>
+          <div class="timeline-content">
+            <h3>Senior Software Engineer <span class="timeline-company">· Operative Media</span></h3>
+            <ul>
+              <li>Built and optimized large-scale applications, including the Adeline AI product and internal analytics tools, using Angular 17+, React 18, Redux Toolkit, PrimeNG, NgRx, AG-Grid, and RxJS.</li>
+              <li>Implemented Jenkins CI/CD pipelines for automated build, test, and deployment to AWS S3/EC2, cutting manual deployment errors by 80%.</li>
+              <li>Led sprint planning and mentored 4+ junior developers, reaching 90%+ code coverage with Jest while trimming bundle size by 40% through code-splitting and performance tuning.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal" data-reveal>
+          <div class="timeline-date mono">Jul 2019 — May 2022</div>
+          <div class="timeline-content">
+            <h3>Software Engineer <span class="timeline-company">· Cropin Technology</span></h3>
+            <ul>
+              <li>Developed an AgriTech product surfacing farmer data, land details, crop quality, and growth recommendations by location.</li>
+              <li>Cut load time by 50% using Chrome DevTools and Lighthouse, improving core web vitals and overall user experience.</li>
+              <li>Built responsive, feature-rich UIs with React, Redux, SCSS, and Chart.js, applying code-splitting and lazy loading across a team of 6+.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal" data-reveal>
+          <div class="timeline-date mono">Apr 2018 — Jun 2019</div>
+          <div class="timeline-content">
+            <h3>Software Engineer <span class="timeline-company">· Carelon Global Solutions (Legato Healthcare)</span></h3>
+            <ul>
+              <li>Built a config-driven insurance application from scratch, enabling client-specific UIs through JSON-driven configuration and reusable components.</li>
+              <li>Raised user engagement by 20% with accessible, WCAG 2.1-compliant design patterns, using Angular 6+, NgRx, RxJS, and Material UI.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal" data-reveal>
+          <div class="timeline-date mono">Nov 2017 — Apr 2018</div>
+          <div class="timeline-content">
+            <h3>Software Engineer <span class="timeline-company">· ITC Infotech (Mobinious Tech)</span></h3>
+            <ul>
+              <li>Migrated a German banking application from Angular 1 to Angular 4, improving scalability and UI with SCSS and Bootstrap 3.</li>
+              <li>Raised code coverage from 40% to 70% by introducing Protractor end-to-end tests.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal" data-reveal>
+          <div class="timeline-date mono">Aug 2015 — Nov 2017</div>
+          <div class="timeline-content">
+            <h3>Software Engineer <span class="timeline-company">· eRx Solutions</span></h3>
+            <ul>
+              <li>Built a responsive UI for a Google pricing management tool with Angular, Bootstrap, and Angular Material, converting design mockups into functional components.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills" id="skills">
+      <div class="section-head">
+        <p class="eyebrow mono">// stack</p>
+        <h2>What I build with</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal" data-reveal>
+          <h3 class="mono">Languages</h3>
+          <ul class="chip-list">
+            <li>JavaScript (ES6+)</li><li>TypeScript</li><li>HTML5</li><li>CSS3 / SCSS</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal" data-reveal>
+          <h3 class="mono">Frameworks &amp; libraries</h3>
+          <ul class="chip-list">
+            <li>React</li><li>Angular</li><li>Redux Toolkit</li><li>NgRx</li><li>RxJS</li><li>PrimeNG</li><li>Tailwind CSS</li><li>Context API</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal" data-reveal>
+          <h3 class="mono">Tools &amp; platforms</h3>
+          <ul class="chip-list">
+            <li>Git</li><li>Bitbucket</li><li>GitHub</li><li>Jira</li><li>Webpack</li><li>Parcel</li><li>Jenkins CI/CD</li><li>AWS S3 / EC2</li><li>GitHub Copilot</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal" data-reveal>
+          <h3 class="mono">Practices &amp; architecture</h3>
+          <ul class="chip-list">
+            <li>Micro-frontend architecture (Nx)</li><li>PWA &amp; service workers</li><li>Web accessibility (ARIA, WCAG 2.1)</li><li>Design patterns</li><li>Jest</li><li>Jasmine</li><li>Karma</li><li>Firebase</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AWARDS ============ -->
+    <section class="awards" id="awards">
+      <div class="section-head">
+        <p class="eyebrow mono">// recognition</p>
+        <h2>Awards</h2>
+      </div>
+      <ul class="awards-list">
+        <li class="reveal" data-reveal>
+          <span class="award-name">OPSPOT Award</span>
+          <span class="award-org">Operative Media</span>
+          <span class="award-date mono">Nov 2023</span>
+        </li>
+        <li class="reveal" data-reveal>
+          <span class="award-name">Best Team — Performance</span>
+          <span class="award-org">Carelon Global Solutions</span>
+          <span class="award-date mono">Mar 2019</span>
+        </li>
+        <li class="reveal" data-reveal>
+          <span class="award-name">Spot Award</span>
+          <span class="award-org">Carelon Global Solutions</span>
+          <span class="award-date mono">Oct 2017</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="education" id="education">
+      <div class="section-head">
+        <p class="eyebrow mono">// education</p>
+        <h2>Education</h2>
+      </div>
+      <div class="education-card reveal" data-reveal>
+        <h3>B.Tech, Computer Science</h3>
+        <p>Haldia Institute of Technology</p>
+        <p class="mono education-date">Jul 2011 — Jul 2015</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ CONTACT / FOOTER ============ -->
+  <footer class="contact" id="contact">
+    <div class="contact-grid">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="contact-inner">
+        <p class="eyebrow mono">// contact</p>
+        <h2>Open to senior &amp; lead frontend roles</h2>
+        <p class="contact-sub">Based in Bengaluru. Happy to work remote, hybrid, or relocate for the right team.</p>
+
+        <div class="contact-links">
+          <a href="mailto:manishverma.cse@gmail.com" class="contact-link">
+            <span class="contact-label mono">Email</span>
+            <span>manishverma.cse@gmail.com</span>
+          </a>
+          <a href="tel:+918981405655" class="contact-link">
+            <span class="contact-label mono">Phone</span>
+            <span>+91 89814 05655</span>
+          </a>
+          <span class="contact-link contact-link-static">
+            <span class="contact-label mono">Location</span>
+            <span>Bengaluru, India</span>
+          </span>
+        </div>
+
+        <a class="btn btn-primary" href="assets/Manish_Kumar_Verma_Resume.pdf" download>Download résumé</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Manish Kumar Verma</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
