@@ -1,6 +1,6 @@
 /* =============================================================
    Manish Kumar Verma — Portfolio
-   Vanilla JS: mobile nav, scroll-reveal, count-up stats.
+   Vanilla JS: mobile nav, scroll-spy, scroll-reveal, count-up stats.
    No build step, no dependencies — edit freely.
    ============================================================= */
 
@@ -21,7 +21,6 @@
       navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
     });
 
-    // close menu when a link is tapped
     navLinks.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
         navLinks.classList.remove("is-open");
@@ -55,7 +54,7 @@
     revealEls.forEach(function (el) { revealObserver.observe(el); });
   }
 
-  /* ---- count-up stats inside the impact console ---- */
+  /* ---- count-up stats ---- */
   var statEls = document.querySelectorAll("[data-stat]");
 
   function animateCount(el) {
@@ -105,5 +104,38 @@
       );
       statEls.forEach(function (el) { statObserver.observe(el); });
     }
+  }
+
+  /* ---- scroll-spy: highlight the current section in the nav ---- */
+  var sectionIds = ["top", "impact", "experience", "skills", "awards", "education", "contact"];
+  var sections = sectionIds
+    .map(function (id) { return document.getElementById(id); })
+    .filter(Boolean);
+  var navAnchors = navLinks
+    ? Array.prototype.slice.call(navLinks.querySelectorAll("a[href^='#']"))
+    : [];
+
+  function setActiveLink(id) {
+    navAnchors.forEach(function (a) {
+      var isMatch = a.getAttribute("href") === "#" + id;
+      a.classList.toggle("is-active", isMatch);
+      if (isMatch) {
+        a.setAttribute("aria-current", "true");
+      } else {
+        a.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  if (sections.length && navAnchors.length && "IntersectionObserver" in window) {
+    var spyObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) setActiveLink(entry.target.id);
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px", threshold: 0 }
+    );
+    sections.forEach(function (el) { spyObserver.observe(el); });
   }
 })();
